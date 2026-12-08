@@ -16,7 +16,7 @@
 <img width="1000" height="67" alt="tumblr_bc0c1e817881502bc8f739b0c9448c08_9c5b4766_400" src="https://github.com/user-attachments/assets/f224336d-9fbb-45d3-9208-72d3dca5aa0d" />
 
  <p align="center">${\textsf{\color{#90ee90} hello. im windy. nice to meet ya! }}$ 
- <p align="left">${\textsf{\color{#90ee90} she/her }}$ 
+ <p align="left">${\textsf{\color{#90ee90} she/him }}$ 
  <p align="right">${\textsf{\color{#90ee90} windys main }}$ 
  <p align="center">${\textsf{\color{#90ee90}  twinkle.　 }}$ 
 
